@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SumbaTour Booking — SumbaSuite</title>
+<meta name="description" content="Booking tour & guide Sumba: paket Weekuri-Mandorak, Lapopu, Pasola, manifest trip, integrasi Bokun/Rezdy/Qontak.">
+<meta name="theme-color" content="#0f766e">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout" id="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" id="brandMark">S</div>
+      <div>
+        <h1 id="brandName">SumbaTour Booking</h1>
+        <p id="brandTagline">SumbaSuite</p>
+      </div>
+    </div>
+    <nav class="nav" id="nav" aria-label="Navigasi utama"></nav>
+    <div class="sidebar-foot">
+      <span class="net-badge" id="netStatus"><span class="dot"></span> Online</span>
+      <p class="muted small">Data demo tersimpan di perangkat ini. Gunakan menu Pengaturan &gt; Backup untuk menyimpan salinan JSON.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Buka/tutup menu">&#9776;</button>
+      <div class="topbar-title">
+        <h2 id="pageTitle">Dashboard</h2>
+        <p id="pageSub" class="muted"></p>
+      </div>
+      <div class="topbar-actions">
+        <span class="muted small" id="saveStatus">Tersimpan lokal</span>
+        <button class="btn ghost" id="btnBackupTop" type="button">Backup JSON</button>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+    <footer class="footer muted small">SumbaTour Booking &middot; bagian dari SumbaSuite &middot; Offline-first untuk Sumba, NTT</footer>
+  </main>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toastRoot" aria-live="polite"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
